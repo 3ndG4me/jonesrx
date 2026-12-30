@@ -1,223 +1,339 @@
 1
-00:00:10,780 --> 00:00:12,140
+00:00:10,000 --> 00:00:12,000
 It’s like I’m falling apart
 
 2
-00:00:12,220 --> 00:00:13,980
+00:00:12,000 --> 00:00:14,000
 Too fast to realize
 
 3
-00:00:14,000 --> 00:00:14,960
+00:00:14,000 --> 00:00:15,000
 The damage is done
 
 4
-00:00:15,060 --> 00:00:17,080
+00:00:15,000 --> 00:00:17,000
 Don’t speak so soon I
 
 5
-00:00:17,080 --> 00:00:17,688
-Know I  already won
+00:00:17,000 --> 00:00:18,000
+I know I already won
 
 6
-00:00:17,840 --> 00:00:19,340
+00:00:18,000 --> 00:00:19,000
 No questions left now
 
 7
-00:00:19,400 --> 00:00:20,700
+00:00:19,000 --> 00:00:20,000
 Could you please step aside
 
 8
-00:00:20,800 --> 00:00:22,200
+00:00:20,000 --> 00:00:22,000
 I’m done wasting my time
 
 9
-00:00:22,480 --> 00:00:23,520
-I’m too fucked up
+00:00:22,000 --> 00:00:23,000
+Cause I’m too fucked up
 
 10
-00:00:23,720 --> 00:00:25,020
+00:00:23,000 --> 00:00:25,000
 I stay lost in my head
 
 11
-00:00:25,120 --> 00:00:26,380
+00:00:25,000 --> 00:00:26,000
 You said that we’re not done
 
 12
-00:00:26,520 --> 00:00:27,940
+00:00:26,000 --> 00:00:28,000
 Yet I’m better off dead
 
 13
-00:00:28,100 --> 00:00:29,280
+00:00:28,000 --> 00:00:29,000
 It’s all too much
 
 14
-00:00:29,400 --> 00:00:30,460
+00:00:29,000 --> 00:00:30,000
 I can’t stomach this debt
 
 15
-00:00:30,600 --> 00:00:31,300
+00:00:30,000 --> 00:00:32,000
 But I know
 
 16
-00:00:32,180 --> 00:00:33,700
+00:00:32,000 --> 00:00:34,000
 I know that you realize
 
 17
-00:00:34,080 --> 00:00:34,920
+00:00:34,000 --> 00:00:35,000
 That I can’t take back
 
 18
-00:00:35,000 --> 00:00:36,300
+00:00:35,000 --> 00:00:36,000
 All the moments we spent
 
 19
-00:00:36,300 --> 00:00:37,760
+00:00:36,000 --> 00:00:37,000
 You’ll stay stuck in my mind
 
 20
-00:00:37,820 --> 00:00:38,992
+00:00:37,000 --> 00:00:39,000
 And I’ll cover the rent
 
 21
-00:00:39,260 --> 00:00:40,520
+00:00:39,000 --> 00:00:40,000
 Just know that I’m here
 
 22
-00:00:40,580 --> 00:00:41,940
+00:00:40,000 --> 00:00:41,000
 For whatever comes next
 
 23
-00:00:41,940 --> 00:00:43,960
+00:00:41,000 --> 00:00:43,000
 Cause you won’t
 
 24
-00:00:43,960 --> 00:00:51,380
+00:00:43,000 --> 00:00:45,000
 No you won’t let me burn out now
 
 25
-00:00:54,580 --> 00:00:57,160
-No you won’t let me burn out now
+00:00:45,000 --> 00:00:49,000
+(Burn out now...)
 
 26
-00:01:04,980 --> 00:01:06,410
+00:00:49,000 --> 00:00:51,000
 No you won’t let me burn out now
 
 27
-00:01:07,780 --> 00:01:10,600
-Don’t waste your time on me
+00:00:51,000 --> 00:00:54,000
+(Burn out now...)
 
 28
-00:01:10,700 --> 00:01:13,360
-I know that I’m empty
-
-29
-00:01:13,440 --> 00:01:17,620
-Please don’t think any less of me
-
-30
-00:01:18,740 --> 00:01:21,700
-Now you’ve seen all I could be
-
-31
-00:01:22,280 --> 00:01:24,640
-I know it looks pretty
-
-32
-00:01:24,820 --> 00:01:28,920
-You know, you just want the best from me
-
-33
-00:01:30,240 --> 00:01:31,380
-I’m too fucked up
-
-34
-00:01:31,480 --> 00:01:32,800
-I stay lost in my head
-
-35
-00:01:32,880 --> 00:01:34,200
-You said that we’re not done
-
-36
-00:01:34,280 --> 00:01:35,700
-Yet I’m better off dead
-
-37
-00:01:35,880 --> 00:01:37,060
-It’s all too much
-
-38
-00:01:37,160 --> 00:01:38,220
-I can’t stomach this debt
-
-39
-00:01:38,360 --> 00:01:39,040
-But I know
-
-40
-00:01:39,960 --> 00:01:41,820
-I know that you realize
-
-41
-00:01:41,840 --> 00:01:42,700
-That I can’t take back
-
-42
-00:01:42,780 --> 00:01:44,080
-All the moments we spent
-
-43
-00:01:44,080 --> 00:01:45,520
-You’ll stay stuck in my mind
-
-44
-00:01:45,580 --> 00:01:46,164
-And I’ll cover the rent
-
-45
-00:01:46,280 --> 00:01:48,280
-Just know that I’m here
-
-46
-00:01:48,360 --> 00:01:49,720
-For whatever comes next
-
-47
-00:01:49,720 --> 00:01:59,690
-Cause you won’t
-
-48
-00:02:02,320 --> 00:02:15,080
+00:00:54,000 --> 00:00:57,000
 No you won’t let me burn out now
 
+29
+00:00:57,000 --> 00:01:01,000
+(Burn out now...)
+
+30
+00:01:07,000 --> 00:01:10,000
+Don’t waste your time on me
+
+31
+00:01:10,000 --> 00:01:13,000
+I know that I’m empty
+
+32
+00:01:13,000 --> 00:01:17,000
+Please don’t think any less of me
+
+33
+00:01:18,000 --> 00:01:22,000
+Now you’ve seen all I could be
+
+34
+00:01:22,000 --> 00:01:24,000
+I know it looks pretty
+
+35
+00:01:24,000 --> 00:01:28,000
+You know, you just want the best from me
+
+36
+00:01:30,000 --> 00:01:31,000
+Cause I’m too fucked up
+
+37
+00:01:31,000 --> 00:01:32,000
+I stay lost in my head
+
+38
+00:01:32,000 --> 00:01:34,000
+You said that we’re not done
+
+39
+00:01:34,000 --> 00:01:35,000
+Yet I’m better off dead
+
+40
+00:01:35,000 --> 00:01:37,000
+It’s all too much
+
+41
+00:01:37,000 --> 00:01:38,000
+I can’t stomach this debt
+
+42
+00:01:38,000 --> 00:01:39,000
+But I know
+
+43
+00:01:39,000 --> 00:01:41,000
+I know that you realize
+
+44
+00:01:41,000 --> 00:01:42,000
+That I can’t take back
+
+45
+00:01:42,000 --> 00:01:44,000
+All the moments we spent
+
+46
+00:01:44,000 --> 00:01:45,000
+You’ll stay stuck in my mind
+
+47
+00:01:45,000 --> 00:01:46,000
+And I’ll cover the rent
+
+48
+00:01:46,000 --> 00:01:48,000
+Just know that I’m here
+
 49
-00:02:15,360 --> 00:02:17,760
-I’m falling apart too fast
+00:01:48,000 --> 00:01:49,000
+For whatever comes next
 
 50
-00:02:17,760 --> 00:02:21,220
-Just scared of the way that my mind won’t rest
+00:01:49,000 --> 00:01:51,000
+Cause you won’t
 
 51
-00:02:21,260 --> 00:02:23,740
-And I know I’m stuck all inside my head
+00:01:51,000 --> 00:01:54,000
+No you won’t let me burn out now
 
 52
-00:02:23,820 --> 00:02:26,580
-But I don’t feel safe no, no I don’t feel safe cause
+00:01:54,000 --> 00:01:56,000
+(Burn out now...)
 
 53
-00:02:26,640 --> 00:02:29,000
-I’m falling apart too fast
+00:01:56,000 --> 00:01:59,000
+No you won’t let me burn out now
 
 54
-00:02:29,800 --> 00:02:32,060
-Scared of you and I know that’s bad
+00:01:59,000 --> 00:02:02,000
+(Burn out now...)
 
 55
-00:02:32,140 --> 00:02:34,280
-Always wanted just what we have
+00:02:02,000 --> 00:02:05,000
+No you won’t let me burn out now
 
 56
-00:02:34,920 --> 00:02:37,860
+00:02:05,000 --> 00:02:09,000
+(Burn out now...)
+
+57
+00:02:15,000 --> 00:02:17,000
+I’m falling apart too fast
+
+58
+00:02:17,000 --> 00:02:21,000
+Just scared of the way that my mind won’t rest
+
+59
+00:02:21,000 --> 00:02:23,000
+And I know I’m stuck all inside my head
+
+60
+00:02:23,000 --> 00:02:26,000
+But I don’t feel safe no, no I don’t feel safe cause
+
+61
+00:02:26,000 --> 00:02:29,000
+I’m falling apart too fast
+
+62
+00:02:29,000 --> 00:02:32,000
+I'm scared of you and I know that’s bad
+
+63
+00:02:32,000 --> 00:02:34,000
+Always wanted just what we have
+
+64
+00:02:34,000 --> 00:02:38,000
 Cause I wanna feel safe here, I wanna feel safer
+
+65
+00:02:41,000 --> 00:02:43,000
+Hey, um...
+
+66
+00:02:43,000 --> 00:02:46,000
+I-I know you don't really feel safe anymore
+
+67
+00:02:46,000 --> 00:02:48,000
+But maybe...
+
+68
+00:02:48,000 --> 00:02:51,000
+Just maybe it's for right now
+
+69
+00:02:51,000 --> 00:02:55,000
+Maybe you don't feel safe, right. now.
+
+70
+00:02:55,000 --> 00:02:57,000
+In THIS moment
+
+71
+00:02:57,000 --> 00:03:01,000
+Which means maybe in the next moment...
+
+72
+00:03:01,000 --> 00:03:03,000
+You will
+
+73
+00:03:03,000 --> 00:03:06,000
+Did you remember to breathe?
+
+74
+00:03:06,000 --> 00:03:08,000
+I know that's ridiculous, but...
+
+75
+00:03:08,000 --> 00:03:12,000
+Just breathe
+
+76
+00:03:12,000 --> 00:03:16,000
+Breathe in for 4...
+
+77
+00:03:16,000 --> 00:03:20,000
+Hold for 4...
+
+78
+00:03:21,000 --> 00:03:25,000
+Breathe out for 4...
+
+79
+00:03:25,000 --> 00:03:29,000
+And hold for 4...
+
+80
+00:03:30,000 --> 00:03:33,000
+Just keep going...
+
+81
+00:03:33,000 --> 00:03:36,000
+Keep breathing...
+
+82
+00:03:36,000 --> 00:03:39,000
+You can detach now
+
+83
+00:03:39,000 --> 00:03:40,000
+and let.
+
+84
+00:03:40,000 --> 00:03:42,000
+this.
+
+85
+00:03:42,000 --> 00:03:46,000
+go.
